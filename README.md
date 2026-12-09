@@ -1,86 +1,65 @@
+<p align="center">
+  <img src="assets/banner-github.png" alt="Ing. Alejo | Mecatrónico — Construyo tecnología. Comparto conocimiento." width="100%">
+</p>
+
 # Hi, I'm Alejandro Chapi
 
-### Mechatronics Engineer | Software Developer | Technical Trainer
+**Mechatronics Engineer · Software Developer · Technical Trainer**
 
-**Ing. Alejo | Mecatrónico**
+Based in Ibarra, Ecuador. I combine engineering, software development and technical education to build practical solutions. My background includes technology project coordination, electronic prototyping and training in applied AI for education.
 
-*Building technology. Sharing knowledge.*
+[Professional portfolio](https://ingalejo.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/alejandrochapijulio)
 
-I'm a Mechatronics Engineer based in Ecuador, interested
-in building practical solutions through engineering,
-software development, IoT, and applied artificial intelligence.
+## Technical background
 
-My background combines technology project development
-with technical training and educational technology.
+### Software development
 
-## Areas of Interest
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat&logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat&logo=nodedotjs)
+![Express](https://img.shields.io/badge/Express-0F172A?style=flat&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat&logo=mongodb)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat&logo=git)
 
-- Software and backend development
-- Mechatronics and embedded systems
-- Internet of Things (IoT)
-- Applied artificial intelligence
-- Educational technology
-- Technology project management
-
-## Technical Background
-
-### Software Development
-
-- Python
-- JavaScript
-- HTML and CSS
-- Node.js and Express
-- REST APIs
-- MongoDB
-- Git and GitHub
+Experience and practice with HTML, CSS, REST APIs and database-backed applications. See my public repositories for learning and teaching materials.
 
 ### Engineering and IoT
 
-- Arduino
-- ESP32 and ESP8266
-- Sensors and electronic prototyping
-- SolidWorks
-- LoRaWAN
+![Arduino](https://img.shields.io/badge/Arduino-0F172A?style=flat&logo=arduino)
+![ESP32](https://img.shields.io/badge/ESP32%20%2F%20ESP8266-0F172A?style=flat&logo=espressif)
+![LoRaWAN](https://img.shields.io/badge/LoRaWAN-0F172A?style=flat)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-0F172A?style=flat)
 
-### Web and Cloud Technologies
+Sensors, embedded systems, electronic prototyping and environmental monitoring.
 
-- Firebase
-- React and Vite (learning and practice)
+### Web and cloud
 
-## Selected Projects
+![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat&logo=firebase)
+![Cloudflare%20Pages](https://img.shields.io/badge/Cloudflare%20Pages-0F172A?style=flat&logo=cloudflare)
 
-### English Quest
+React and Vite: ongoing learning and practice.
 
-A web application designed to support beginner English
-learners through interactive educational activities.
+## Selected projects
 
-- Status: Published web application
-- Project: SabelotodoLab
+| Project | Description | Status / evidence |
+| --- | --- | --- |
+| Ing. Alejo | Professional portfolio for engineering, software and technology projects. | [Live website](https://ingalejo.pages.dev/) · Private source |
+| Talk!e | Gamified language-learning application by SabelotodoLab, evolving from English Quest. | In development · Private source |
+| Ibarra Digital | Collection of community-focused applications for everyday needs. | [Public repository](https://github.com/alejandrochapi94/ibarradigital) · Initial setup |
+| Intelligent Water Quality Monitoring | Undergraduate mechatronics project focused on environmental monitoring and LoRaWAN. | Reconstruction and documentation planned |
 
-[Live application](https://sabelotodo-english.web.app/)
+## Learning and teaching repositories
 
-### Intelligent Water Quality Monitoring
+- [Design Patterns](https://github.com/alejandrochapi94/Design_Patterns) — design patterns learning material.
+- [Python teaching materials](https://github.com/alejandrochapi94/docencia_python) — educational resources for web development with Python.
+- [JavaScript teaching materials](https://github.com/alejandrochapi94/docencia-javascript) — JavaScript educational resources.
 
-A mechatronics and IoT project based on my undergraduate
-degree project.
+## Current focus
 
-- Status: Reconstruction and documentation planned
-- Focus: Environmental monitoring and LoRaWAN
+Building maintainable software, documenting engineering projects, improving testing practices and developing useful educational and community-focused applications.
 
-## Current Focus
-
-- Improving software architecture and testing practices.
-- Documenting engineering and software projects.
-- Building practical educational technology products.
-- Exploring professional opportunities in technology.
-
-## Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/alejandrochapijulio)
-- [SabelotodoLab](https://sabelotodolab.fun/)
+Open to professional opportunities in software development, mechatronics, IoT and applied AI in Ecuador.
 
 ---
 
-**Ing. Alejo | Mecatrónico**
-
-Building technology. Sharing knowledge.
+**Ing. Alejo | Mecatrónico** — Building technology. Sharing knowledge.

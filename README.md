@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-github.png" alt="Ing. Alejo | Mecatrónico — Construyo tecnología. Comparto conocimiento." width="100%">
+  <img src="banner-github.png" alt="Ing. Alejo | Mecatrónico — Construyo tecnología. Comparto conocimiento." width="100%">
 </p>
 
 # Hi, I'm Alejandro Chapi
